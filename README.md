@@ -15,7 +15,7 @@ This project is Source-Available but is NOT Open Source. 
 * **Mandatory Attribution:** Per the terms of the license, any permitted fork must retain all original copyright notices and attribution to DaniezDev/DaniezOnSFUSD.
 * **Enforcement:** Unauthorized reproduction or modification of the proprietary homepage architecture will result in an immediate DMCA takedown notice and automatic termination of your license to use the code.
 
-Please review the full **LICENSE** file in the DaniezDev repository for comprehensive legal terms before forking or interacting with this project. 
+Please review the full [**LICENSE**](https://github.com/DaniezDev/homepage/blob/main/LICENCE) file in the DaniezDev repository for comprehensive legal terms before forking or interacting with this project. 
 
 ### Overview
 
@@ -45,8 +45,8 @@ A high-performance community hub and game library optimized for SFUSD Chromebook
 
 Developing fun systems for our Chromebooks! 
 
-* **GitHub:** [DaniezDev](https://github.com/daniezdev | [DaniezOnSFUSD](https://github.com/daniezonsfusd)
-* **Discord:** Join our community
+* **GitHub:** [DaniezDev](https://github.com/daniezdev) | [DaniezOnSFUSD](https://github.com/daniezonsfusd)
+* **Discord:** [Join our community](https://discord.gg/V9nVwu836D)
 * **Twitch:** DaniezGameMC
 
 For feature requests or game suggestions, use the appropriate feedback form based on whether you are an **SFUSD Student** or an **External User**. They can be accessed near the Dev Change Log near the bottom.
